@@ -1,0 +1,7 @@
+ESP8266 NodeMCU
+Soil Moisture Sensor
+Relay Module
+Water Pump
+Jumper Wires
+Power Supply
+DHT11
